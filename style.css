@@ -1,9 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=Redaction+10:ital,wght@0,400;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-     font-family: "Redaction 10", serif;
+    font-family: "Work Sans", sans-serif;
     letter-spacing: -0.48;
     
 }
@@ -11,8 +11,11 @@
 nav{
     gap: 20px;
     align-items: center;
-    padding: 20px 75px;
+    padding: 10px 75px;
     background-color:white;
+    position: fixed;
+    top: 0px;
+    z-index: 6;
     
 }
 .logo{
@@ -93,11 +96,15 @@ nav{
     transform: scale(0.99);
     /* border: none; */
 }
-.earn, .news, .products, .english{
-    padding: 20px 8px; 
+.earn, .products, .eng{
+    padding: 20px 0px; 
+}
+.eu{
+    align-items: center;
     
 }
 .dropd{
+    box-shadow: 0px 0px 1px .1px;
     background-color:#e2e1e1;
     color: white;
     padding: 10px 80px 20px 15px;
@@ -107,15 +114,16 @@ nav{
     flex-direction: column;
     gap: 5px;
     position: absolute;
-    top: 75px;
+    top: 70px;
     right: 295px;
+    z-index: 5;
 }
 .lang:hover .lang-dd{
     display: flex;
 }
 
 .dropd1{
-    border: 1px solid black;
+    box-shadow: 0px 0px 1px .1px;
     background-color:white;
     color: white;
     padding: 20px 20px 40px 15px;
@@ -127,8 +135,9 @@ nav{
     gap: 5px;
     position: absolute;
     box-shadow: 0px 0px 1px .1px;
-    top: 75px;
+    top: 78px;
     left: 450px;
+    
 }
 .earn-ul, .product-ul{
     gap: 20px;
@@ -137,7 +146,7 @@ nav{
 
 .border-bm{
     border-bottom:0.2px solid #4f3fd7;
-    padding-bottom: 25px;
+    padding-bottom: 10px;
 }
 .img-creator, .img-referral, .img-rewards{
     padding: 3px 8px;
@@ -153,17 +162,18 @@ nav{
 
 .h-effect{
     background-color: white;
+    padding: 2px;
 }
 .h-effect:hover{
     background-color: whitesmoke;
 }
 
 .dropd2{
-    border: 1px solid black;
+    box-shadow: 0px 0px 1px .1px;
     background-color:white;
     color: white;
-    padding: 20px 20px 40px 15px;
-    width: 23%;
+    padding: 18px 20px 35px 15px;
+    width: 24%;
     border-radius: 20px;
     text-wrap: nowrap;
     display: none;
@@ -171,10 +181,204 @@ nav{
     gap: 20px;
     position: absolute;
     box-shadow: 0px 0px 1px .1px;
-    top: 75px;
+    top: 78px;
     left: 360px;
 }
 
 .product:hover .product-dd{
     display: flex;
 }
+
+.hero{
+    width: 100%;
+    height: 115dvh;
+   background-color: #4f3fd7;
+   background-image: url(https://cdn.prod.website-files.com/67d85bdb392a92fa03e2f524/681149da8df0d9921c04e3fc_hero%20bg.svg);
+   background-size: 100% 880px;
+   background-repeat: no-repeat;
+   background-position:top right;
+   position: relative;
+}
+
+.sec-component{
+    padding-top: 150px;
+    padding-left: 100px;
+    height: 110dvh;
+
+}
+.flag{
+    width: 83%;
+    height: 50px;
+    overflow: hidden;
+    position: relative;
+    z-index: 2;
+}
+.cover1{
+    z-index: 1;
+    position: absolute;
+    border: none;
+    
+}
+.cover2{
+    z-index: 1;
+    position: absolute;
+    transform: scale(-1);
+    left: 540px;
+    border: none;
+}
+.box1{
+    margin-top: 20px;
+    
+}
+.box2{
+    margin-top: 0px;
+    
+}
+.receive{
+    font-size: 88px;
+    line-height: 115px;
+    letter-spacing: -6.72px;
+    color: white;
+    margin: 20px 0px;
+}
+.get-paid{
+    font-size: 18px;
+    line-height: 23.4px;
+    letter-spacing: -1.26px;
+    width: 45%;
+    padding: 0px 6px;
+    color: white;
+}
+.img1{
+    height: 810px;
+    width: 990px;
+    z-index: 4;
+    position: absolute;
+    left: 530px;
+    top: 80px;
+
+}
+
+.img2{
+    height: 170px;
+    width: 335px;
+    z-index: 5;
+    position: absolute;
+    left: 648px;
+    top: 636px;
+    border-radius: 20px;
+    backdrop-filter: blur(25px);
+
+}
+.btn1{
+    margin: 40px 0px;
+    gap: 20px;
+
+}
+.create1{
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: -0.5PX;
+    padding: 10px 15px;
+    border-radius: 15px;
+    background-color: white;
+    color:#4f3fd7;
+    border: 1px solid #4f3fd7;
+}
+.download{
+    background-color: #CAC5F3;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 0px 18px;
+    line-height: 26.08px;
+    letter-spacing: -0.64px;
+    border-radius: 15px;
+    border: none;
+    align-items: center;
+}
+.fa-apple{
+    border-right: 1px solid #dad6f7;
+    color: white;
+    font-size: 18px;
+}
+.fa-google-play{
+    color: white;
+    margin-left: 2px;
+    margin-right: 4px;
+
+}
+.download:hover{
+    .fa-apple{
+        color: black;
+        border-right:1px solid rgb(43, 41, 41);
+       
+    }
+     .fa-google-play{
+           color: black; 
+        }
+
+}
+
+
+.qrcode{
+    background-color: white;
+    width: 150px;
+    height: 150px;
+    display: none;
+    
+
+}
+.download-wrap{
+    position: relative;
+
+}
+.download{
+    height: 100%;
+    cursor: pointer;
+}
+.qr-drop{
+    display: none;
+    position: absolute;
+    top: 100%;
+    padding-top: 10px;
+    z-index: 10;
+    left: 5px;
+}
+.download-wrap:hover .qr-drop{
+    display: block;
+}
+.qr-card{
+    width: 180px;
+    padding: 15px 10px;
+    background-color: white;
+    color: black;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: -0.64px;
+    text-align: center;
+    border-radius: 15px;
+}
+
+.container2{
+    width: 100%;
+    margin: 45px auto;
+    /* border: 1px solid black; */
+}
+.logos{
+    width: 90%;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 32px;
+    /* border: 1px solid black; */
+    place-items: center;
+
+} 
+.p{
+    text-align: center;
+    font-size: 13px;
+    line-height: 21px;
+    letter-spacing: -0.48px;
+    font-weight: 500;
+}
+

@@ -8,6 +8,7 @@
     
 }
 
+
 nav{
     gap: 20px;
     align-items: center;
@@ -612,6 +613,259 @@ nav{
 .rating-img{
     margin-top: 3px;
 }
+
+.bg{
+    position: sticky;
+    top: 0;
+    height: 100dvh;
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.cont-post{
+    position: relative;
+
+}
+.bg-img1{
+    background-image: url(https://cdn.prod.website-files.com/67d85bdb392a92fa03e2f524/6970bf1187dee404aee42a83_Raenest_India_2.png);
+    background-size: 105%;
+    
+}
+.bg-img2{
+    background-image: url(https://cdn.prod.website-files.com/67d85bdb392a92fa03e2f524/67da657539515e002e5ccd03_global%20acc%20slider2%20img.png);
+    background-size: 105%;
+}
+.bg-img3{
+    background-image: url(https://cdn.prod.website-files.com/67d85bdb392a92fa03e2f524/69d79ee49c0d8b67d4ad1a64_newvisacard-p-1080.jpg);
+    background-size: 105%;
+}
+.bg-img4{
+    background-image: url(https://cdn.prod.website-files.com/67d85bdb392a92fa03e2f524/69735a6bd934d9d0ad410999_Raenest_55.png);
+    background-size: 105%;
+}
+.bg-img5{
+    background-image: url(https://cdn.prod.website-files.com/67d85bdb392a92fa03e2f524/6973511d15f05ffbebd9d4f1_Raenest_Philipines%201-p-1080.png);
+    background-size: 105%;
+}
+
+.rec-money{
+    position: absolute;
+    left: 80px;
+    top: 80px;
+    font-weight: 600;
+    font-size: 28px;
+    letter-spacing: -3px;
+    line-height: 61px;
+
+}
+.imgr1{
+   position: absolute;
+   top: 423px;
+   left: 242px; 
+   backdrop-filter: blur(30px);
+   border-radius: 15px;
+}
+.d-reliable{
+    position: absolute;
+    top: 450px;
+    left: 830px;
+    width: 32%;
+}
+.d-reliable h3{
+    font-weight: 600;
+    font-size: 37px;
+    letter-spacing: -0.98px;
+    line-height: 61px;
+}
+.d-reliable :nth-child(2) {
+    font-weight: 400;
+    font-size: 16px;
+    letter-spacing: -0.48px;
+    line-height: 25px;
+    width: 88%;
+}
+.d-reliable :nth-child(3){
+     font-weight: 500;
+    font-size: 16px;
+    letter-spacing: -0.58px;
+    line-height: 50px;
+}
+.fa-arrow-right{
+    color: black;
+    background-color: #e6ff00;
+    font-size: 10px;
+    font-weight: 100;
+    border-radius: 120px;
+    padding: 2px;
+}
+.global{
+    position: absolute;
+    left: 70px;
+    top: 80px;
+    font-weight: 600;
+    font-size: 28px;
+    letter-spacing: -3px;
+    line-height: 61px;
+
+}
+.imgr2{
+   position: absolute;
+   top: 288px;
+   left: 955px; 
+   backdrop-filter: blur(10px);
+   border-radius: 15px;
+}
+.glo-acc{
+    position: absolute;
+    top: 300px;
+    left: 300px;
+    width: 32%;
+}
+.h-3{
+    font-weight: 600;
+    font-size: 37px;
+    letter-spacing: -0.98px;
+    line-height: 61px;
+}
+.p1{
+    font-weight: 400;
+    font-size: 15px;
+    letter-spacing: -0.58px;
+    line-height: 25px;
+    width: 82%;
+}
+.p2{
+     font-weight: 500;
+    font-size: 16px;
+    letter-spacing: -0.58px;
+    line-height: 50px;
+}
+.cards{
+    position: absolute;
+    left: 100px;
+    top: 80px;
+    font-weight: 600;
+    font-size: 28px;
+    letter-spacing: -3px;
+    line-height: 61px;
+
+}
+.imgr3{
+   position: absolute;
+   top: 228px;
+   left: 425px; 
+   backdrop-filter: blur(10px);
+   border-radius: 15px;
+}
+.cards-for{
+    position: absolute;
+    top: 420px;
+    left: 110px;
+    width: 32%;
+}
+.h-three{
+    font-weight: 600;
+    font-size: 37px;
+    letter-spacing: -1.98px;
+    line-height: 61px;
+}
+.pone{
+    font-weight: 400;
+    font-size: 15px;
+    letter-spacing: -0.68px;
+    line-height: 22px;
+    width: 82%;
+}
+.ptwo{
+     font-weight: 500;
+    font-size: 16px;
+    letter-spacing: -0.58px;
+    line-height: 50px;
+}
+.send-m{
+    position: absolute;
+    left: 100px;
+    top: 80px;
+    font-weight: 600;
+    font-size: 28px;
+    letter-spacing: -3px;
+    line-height: 61px;
+
+}
+.imgr4{
+   position: absolute;
+   top: 398px;
+   left: 305px; 
+   backdrop-filter: blur(10px);
+   border-radius: 15px;
+}
+.fast-m{
+    position: absolute;
+    top: 460px;
+    left: 950px; 
+    width: 32%;
+}
+.h-iii{
+    font-weight: 600;
+    font-size: 37px;
+    letter-spacing: -1.98px;
+    line-height: 61px;
+}
+.pi{
+    font-weight: 400;
+    font-size: 15px;
+    letter-spacing: -0.68px;
+    line-height: 22px;
+    width: 82%;
+}
+.pii{
+     font-weight: 500;
+    font-size: 16px;
+    letter-spacing: -0.58px;
+    line-height: 50px;
+}
+.Earn{
+    position: absolute;
+    left: 100px;
+    top: 80px;
+    font-weight: 600;
+    font-size: 28px;
+    letter-spacing: -3px;
+    line-height: 61px;
+
+}
+
+.ex-reward{
+    position: absolute;
+    top: 325px;
+    left: 930px; 
+    width: 32%;
+}
+.h-Three{
+    font-weight: 600;
+    font-size: 37px;
+    letter-spacing: -1.98px;
+    line-height: 61px;
+}
+.pOne{
+    font-weight: 400;
+    font-size: 15px;
+    letter-spacing: -0.68px;
+    line-height: 22px;
+    width: 82%;
+}
+.pTwo{
+     font-weight: 500;
+    font-size: 16px;
+    letter-spacing: -0.58px;
+    line-height: 50px;
+}
+
+
+
+
+
 
 
 
